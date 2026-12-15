@@ -50130,6 +50130,29 @@
     {
         "chain_name": "terra2",
         "chain_id": "phoenix-1",
+        "base": "factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA",
+        "name": "Solid Liquid Staked CAPA",
+        "display": "xCAPA",
+        "symbol": "xCAPA",
+        "denoms": [
+            {
+                "denom": "factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA",
+                "exponent": 0
+            },
+            {
+                "denom": "xCAPA",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.svg",
+            "valopers_logo": "https://api.valopers.com/logos/terra.svg"
+        }
+    },
+    {
+        "chain_name": "terra2",
+        "chain_id": "phoenix-1",
         "base": "ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62",
         "name": "Eureka Bridged PAX Gold (Terra)",
         "display": "paxg",
@@ -65652,6 +65675,28 @@
         ],
         "logo_URIs": {
             "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kopi/images/asusdc.svg"
+        }
+    },
+    {
+        "chain_name": "aether",
+        "chain_id": "aether-1",
+        "base": "uaeth",
+        "name": "Aether",
+        "display": "aeth",
+        "symbol": "AETH",
+        "denoms": [
+            {
+                "denom": "uaeth",
+                "exponent": 0
+            },
+            {
+                "denom": "aeth",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg"
         }
     },
     {
