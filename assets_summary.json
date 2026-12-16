@@ -11551,6 +11551,111 @@
         }
     },
     {
+        "chain_name": "axiome1",
+        "chain_id": "axiome-1",
+        "base": "uaxm",
+        "name": "Axiome",
+        "display": "axm",
+        "symbol": "AXM",
+        "denoms": [
+            {
+                "denom": "uaxm",
+                "exponent": 0
+            },
+            {
+                "denom": "axm",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/axiome/images/axiome.png"
+        }
+    },
+    {
+        "chain_name": "axiome1",
+        "chain_id": "axiome-1",
+        "base": "uret",
+        "name": "Referral Energy Token",
+        "display": "ret",
+        "symbol": "RET",
+        "denoms": [
+            {
+                "denom": "uret",
+                "exponent": 0
+            },
+            {
+                "denom": "ret",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/axiome/images/ret.png"
+        }
+    },
+    {
+        "chain_name": "axiome1",
+        "chain_id": "axiome-1",
+        "base": "cw20:axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a",
+        "name": "RIP",
+        "display": "rip",
+        "symbol": "RIP",
+        "denoms": [
+            {
+                "denom": "cw20:axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a",
+                "exponent": 0
+            },
+            {
+                "denom": "rip",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/axiome/images/rip.png"
+        }
+    },
+    {
+        "chain_name": "axiome1",
+        "chain_id": "axiome-1",
+        "base": "cw20:axm1cdup3cyz9c39c3gujmf02zkp2krr7ysxs2t6ev04kt2rw80vjf5s6l4ut7",
+        "name": "HUNT",
+        "display": "hunt",
+        "symbol": "HUNT",
+        "denoms": [
+            {
+                "denom": "cw20:axm1cdup3cyz9c39c3gujmf02zkp2krr7ysxs2t6ev04kt2rw80vjf5s6l4ut7",
+                "exponent": 0
+            },
+            {
+                "denom": "hunt",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/axiome/images/hunt.png"
+        }
+    },
+    {
+        "chain_name": "axiome1",
+        "chain_id": "axiome-1",
+        "base": "cw20:axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46",
+        "name": "Collexium",
+        "display": "clx",
+        "symbol": "CLX",
+        "denoms": [
+            {
+                "denom": "cw20:axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46",
+                "exponent": 0
+            },
+            {
+                "denom": "clx",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/axiome/images/clx.png"
+        }
+    },
+    {
         "chain_name": "tenet",
         "chain_id": "tenet_1559-1",
         "base": "atenet",
@@ -41040,7 +41145,7 @@
     },
     {
         "chain_name": "axiome",
-        "chain_id": "axiome-1",
+        "chain_id": "axiome-3",
         "base": "uaxm",
         "name": "Axiome",
         "display": "axm",
@@ -41061,7 +41166,7 @@
     },
     {
         "chain_name": "axiome",
-        "chain_id": "axiome-1",
+        "chain_id": "axiome-3",
         "base": "uret",
         "name": "Referral Energy Token",
         "display": "ret",
@@ -41082,7 +41187,7 @@
     },
     {
         "chain_name": "axiome",
-        "chain_id": "axiome-1",
+        "chain_id": "axiome-3",
         "base": "cw20:axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a",
         "name": "RIP",
         "display": "rip",
@@ -41103,7 +41208,7 @@
     },
     {
         "chain_name": "axiome",
-        "chain_id": "axiome-1",
+        "chain_id": "axiome-3",
         "base": "cw20:axm1cdup3cyz9c39c3gujmf02zkp2krr7ysxs2t6ev04kt2rw80vjf5s6l4ut7",
         "name": "HUNT",
         "display": "hunt",
@@ -41124,7 +41229,7 @@
     },
     {
         "chain_name": "axiome",
-        "chain_id": "axiome-1",
+        "chain_id": "axiome-3",
         "base": "cw20:axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46",
         "name": "Collexium",
         "display": "clx",
@@ -55449,6 +55554,28 @@
         ],
         "logo_URIs": {
             "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/testnets/raitestnet/images/rai.png"
+        }
+    },
+    {
+        "chain_name": "kaptratestnet",
+        "chain_id": "kaptra-testnet-1",
+        "base": "ukptr",
+        "name": "Kaptra",
+        "display": "kptr",
+        "symbol": "KPTR",
+        "denoms": [
+            {
+                "denom": "ukptr",
+                "exponent": 0
+            },
+            {
+                "denom": "kptr",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/testnets/kaptratestnet/images/kaptra.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/testnets/kaptratestnet/images/kaptra.svg"
         }
     },
     {
